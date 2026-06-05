@@ -1,0 +1,11 @@
+{
+  "name": "excalidraw",
+  "displayName": "Excalidraw Diagrams",
+  "version": "0.1.0",
+  "description": "Generate visually excellent, hand-drawn-style Excalidraw diagrams for anything — architectures, pipelines, flows, papers, decisions. Renders locally to PNG, inspects its own output, and iterates. Decomposes big systems into linked component views.",
+  "author": { "name": "Siddhant Panpatil" },
+  "homepage": "https://github.com/sidfeels/excalidraw-diagrams",
+  "repository": "https://github.com/sidfeels/excalidraw-diagrams",
+  "license": "MIT",
+  "keywords": ["excalidraw", "diagrams", "architecture", "visualization", "whiteboard", "claude-code"]
+}

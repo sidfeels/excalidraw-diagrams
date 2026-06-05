@@ -1,0 +1,14 @@
+{
+  "name": "excalidraw-diagrams",
+  "owner": { "name": "Siddhant Panpatil" },
+  "description": "Best-in-class Excalidraw diagram generation for Claude Code",
+  "plugins": [
+    {
+      "name": "excalidraw",
+      "source": "./",
+      "description": "Generate visually excellent, hand-drawn-style Excalidraw diagrams for anything — with a local render-and-inspect loop.",
+      "category": "visualization",
+      "tags": ["excalidraw", "diagrams", "architecture", "visualization"]
+    }
+  ]
+}
